@@ -13,20 +13,8 @@ Estou constantemente estudando, desenvolvendo projetos e buscando evoluir minhas
 ## Tecnologias & Ferramentas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,flask,js,sqlite,postgres,linux,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,flask,js,postgres,linux,git,github" />
 </p>
-
----
-
-## Atualmente estudando
-
-* 🐍 Python e desenvolvimento Back-end
-* ☕ Java
-* 🔌 APIs REST
-* 🗄️ Bancos de dados
-* 🐧 Linux
-* 🌐 Desenvolvimento Web
-* ☁️ Deploy e infraestrutura
 
 ---
 
