@@ -1,6 +1,6 @@
 # Kaio Bezerra
 
-### 💻 Desenvolvedor Back-end | Python | Java | APIs | Linux
+### 💻 Desenvolvedor Back-end | Python | C++ | APIs | Linux
 
 Sou desenvolvedor de software apaixonado por tecnologia e por transformar ideias em projetos reais.
 
