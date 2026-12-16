@@ -4,7 +4,7 @@
 
 Sou desenvolvedor de software apaixonado por tecnologia e por transformar ideias em projetos reais.
 
-Atualmente, tenho como foco o desenvolvimento **Back-end**, principalmente utilizando **Python e Java**, criação de **APIs** e desenvolvimento de aplicações web. Também tenho grande interesse por **Linux, bancos de dados e Cybersecurity**.
+Atualmente, tenho como foco o desenvolvimento **Back-end**, principalmente utilizando **Python e C++**, criação de **APIs** e desenvolvimento de aplicações web. Também tenho grande interesse por **Linux, bancos de dados e Cybersecurity**.
 
 Estou constantemente estudando, desenvolvendo projetos e buscando evoluir minhas habilidades na área de tecnologia.
 
